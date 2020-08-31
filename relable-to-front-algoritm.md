@@ -1,0 +1,1 @@
+[relable to front-algoritm](http://www.euroinformatica.ro/documentation/programming/!!!Algorithms_CORMEN!!!/DDU0165.html)
