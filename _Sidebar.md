@@ -1,0 +1,1 @@
+[relable to front](https://www.geeksforgeeks.org/relabel-to-front-algorithm/)
